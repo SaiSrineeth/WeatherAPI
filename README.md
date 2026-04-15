@@ -1,3 +1,32 @@
+# Weather Dashboard
+
+React Weather Dashboard using OpenWeatherMap API.
+
+Setup
+
+1. Create a file named `.env` in the project root with:
+
+```
+REACT_APP_WEATHER_API_KEY=your_openweather_api_key_here
+```
+
+2. Install dependencies (already included in this workspace):
+
+```bash
+npm install
+```
+
+3. Run dev server:
+
+```bash
+npm start
+```
+
+Notes
+
+- Charts use `react-chartjs-2` + `chart.js`.
+- API calls use `src/services/WeatherService.js`.
+- If geolocation is denied, use the search box.
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
